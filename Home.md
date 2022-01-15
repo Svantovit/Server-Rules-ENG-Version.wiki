@@ -2,8 +2,7 @@
 
  
 
-**General Rules  **
-
+**General Rules**
 _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, we must remember that roleplay must be the primary focus in any interaction. _  
 
  Be nice and have fun.   
@@ -16,15 +15,19 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 
 * No advertising of any other servers in the TheRoadRP discord or via direct message to any TheRoadRP - members.  
 
-  
 
-**Age Limit  **
+***
 
-**16 years old and up  **
 
-  
+**Age Limit**
 
-**Character Names  **
+**16 years old and up**
+
+
+***
+ 
+
+**Character Names**
  
 * Character names have to include a first name and a last name, callsigns have to be in '' ( example: Dave 'Hotrod' Stevensen) 
 
