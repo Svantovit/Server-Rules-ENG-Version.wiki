@@ -242,7 +242,7 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 
 **Base Raiding Rules**
 
-**RAIDING IS NOT ALLOWED! **
+**RAIDING IS NOT ALLOWED!**
 
 
 ***
@@ -319,7 +319,8 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
   
 
 **Insurance Policies**
-** * admins will replace your vehicle no questions asked if you crash or glitch and it ruins your vehicle. (with video proof) **  
+**admins will replace your vehicle no questions asked if you crash or glitch and it ruins your vehicle.** 
+**(with video proof) ** 
 
 ***
 
