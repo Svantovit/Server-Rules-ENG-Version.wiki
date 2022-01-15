@@ -85,7 +85,7 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 
 **Hostile Roleplay**
 
-**To engage in hostile roleplay, you must follow these rules. Engaging in hostile roleplay does have its risks. Do so at your own risk.  **
+**To engage in hostile roleplay, you must follow these rules. Engaging in hostile roleplay does have its risks. Do so at your own risk.**
 
 * 1. There is no hostile roleplay allowed within 750m of a Trader.   
 
