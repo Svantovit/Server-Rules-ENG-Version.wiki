@@ -36,8 +36,10 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 * its not allowed to have racist or discriminating callsigns 
 
   
+***
 
-**In/Out of Character  **
+
+**In/Out of Character**
 
 * 1. You must remain in character in any interaction unless it is for a completely valid reason.  
 
@@ -47,6 +49,8 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 
 * 4. Catch me outside/in clause: If an admin hears a player tell someone to "Meet me 750 out of the trader" or to "Meet me in Tunnel, bro" we will TP you to where you requested, and PVP you as requested. AKA, kill you. Don't do this, it's breaking character and RP.  
 
+
+***
   
 
 **KOS/KOS ZONES **
