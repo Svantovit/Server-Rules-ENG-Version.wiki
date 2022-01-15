@@ -53,9 +53,9 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 ***
   
 
-**KOS/KOS ZONES **
+**KOS/KOS ZONES**
 
-* 1. Killing on Sight is not allowed. As noted before, roleplay is the primary focus of the server and before any killing, there must be roleplay unless in a KOS Zone marked with a red circle.   
+* 1. Killing on Sight is not allowed. As noted before, roleplay is the primary focus of the server and before any killing, there must be roleplay unless in a KOS Zone marked with a purpel circle.   
 
 * 2. KOS Zones are marked with a red circle and you are allowed to KOS inside these zones only.    
 
@@ -65,13 +65,13 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 
 * 5. You must be recording at all times while in the KOS zone.   
 
-  
+**All KOS zones are marked with a purple circle and you will know if you are in a zone by looking in the bottom right of your screen. There will be crossed swords indicating you are in a KOS zone.**
 
-All KOS zones are marked with a purple circle and you will know if you are in a zone by looking in the bottom right of your screen. There will be crossed swords indicating you are in a KOS zone.  
+ 
+***
+ 
 
-  
-
-**Car Griefing/Covers  **
+**Car Griefing/Covers**
 
 * Don’t do it. This means shooting people’s tires out or damaging their car in general when their car is just standing still. However, if you are in a hostile situation and they are attacking you, you may damage their vehicle.  
 
@@ -79,9 +79,11 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * its not allowed to use a lockpick on locked cars 
 
-  
 
-**Hostile Roleplay   **
+***
+
+
+**Hostile Roleplay**
 
 **To engage in hostile roleplay, you must follow these rules. Engaging in hostile roleplay does have its risks. Do so at your own risk.  **
 
@@ -132,43 +134,53 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * 1. If you are clearly outnumbered in an interaction, such as getting held up by 5 bandits and you try to kill them all. That is unrealistic and is not valuing your life whatsoever.  
 
-* 2. Not valuing your life can result in someone killing you. (i.e. if you say “shoot me”, you can be killed)  
+*** 2. Not valuing your life can result in someone killing you. (i.e. if you say “shoot me”, you can be killed)**
 
+
+***
   
 
   
 
-**New Life Rule  **
+**New Life Rule**
 
 * **Whenever you die, you must not remember any events leading up to your death. You may not return to any previous situations you may have been involved in. For example, if you are raided and you die in the raid, you are not allowed to join back into the fight. You are dead to them, therefore cannot retaliate.  **
 
   
+***
 
-**Combat Logging  **
+
+**Combat Logging**
 
 * Combat logging is not allowed. This is when a player logs out to avoid a certain interaction. The only time you may log out is when all interaction is over and 5 minutes have passed with no interaction.  
 
 * If you crash rather than combat log, it sometimes looks to us like you have combat logged so you must provide your crash log to admins upon request by going to C:\Users\(username)\AppData\Local\DayZ.  
 
+
+***
   
 
-**Power Gaming  **
+**Power Gaming**
 
 * Powergaming is not allowed. This is when you are giving yourself an advantage through the use of game mechanics. An example of power gaming is despawning items by picking them up and throwing them down so others do not have access to them. Duping items is also another example. (Repetitive suicide is considered powergaming and will be punished as such)  
 
-  
+ 
+***
+ 
 
-* Metagaming  
+**Metagaming**
 
 * Metagaming is using any out of character knowledge to gain an advantage over another player or group. It also includes using third party communication when your character is unable to in game (does not have a working radio on their body). All information you use in game must come from the in character Discord channel or through in game voice chat.   
 
 * However, you are allowed to use third party voice software such as Discord to talk to team members if you have a working radio on your character. If you are caught without one, you may be banned.  
 
-*(you should only use the Server Discord if you are Playing on the Server) 
+**(you should only use the Server Discord if you are Playing on the Server) **
 
+
+***
    
 
-**Consequences  **
+**Consequences**
 
 * First offense: Warning  
 * Second Offense: 1-7 day ban  
@@ -180,12 +192,16 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 **If at any time you feel you have been wrongfully banned, please open a support ticket and staff will review your ban.  **
 
 
-**Faction Definition ** 
+***
+
+**Faction Definition** 
 
 * A faction is defined as a group of 4 or more players. Any number of people running together of 3 or less will be considered solo for the purpose of definition.   
 
+***
+
   
-**Base Building Rules  **
+**Base Building Rules**
 
   
 * 1. No building within 250m of trader.   
@@ -206,9 +222,11 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * 10. Paper and stuff nobody needs: Please put evrytime your Paper and stuff you dont need in a Fireplace 
 
+
+***
   
 
-**Flag Poles  **
+**Flag Poles**
 
 * 1. You are not allowed to steal other player's flags.  
 
@@ -218,14 +236,19 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * 4. You are only allowed to have one flag per base/outpost. However, if you rather sacrifice your outpost, you may extend your base and use 2 flags.  
 
+
+***
   
 
-**Base Raiding Rules  **
+**Base Raiding Rules**
 
-* **RAIDING IS NOT ALLOWED!**   
+**RAIDING IS NOT ALLOWED! **
+
+
+***
 
   
-**Hostage Situations  **
+**Hostage Situations**
 
 * Hostage situations/kidnapping is allowed. The victim held hostage must value their life and their actions must reflect such. You may only keep someone hostage for a maximum of 1 hour unless the victim complies to being held for longer. If you are being treated unfairly, please open a support ticket and staff will intervene.  
 
@@ -233,8 +256,10 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * Someone other than the one being held hostage can place a bounty on the group that has taken the hostage so long as it follows all other rules and there is no metagaming. To place a bounty, you may announce it in “in character communication” in Discord.  
 
-*** P.S. If they are handcuffed, remove them before restart as this will maybe kill them.**  
+**P.S. If they are handcuffed, remove them before restart as this will maybe kill them.**
 
+
+***
 
 
 **Limitations**  
@@ -247,9 +272,11 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * If you are found violating this rule you will be contacted and if there is no response, we will start deleting vehicles starting with least expensive to most expensive to fall within the rules.  
 
+
+***
   
 
-**Trader Rules ** 
+**Trader Rules** 
 
 * 1. No hostile RP within 750m of the Market.  
 
@@ -261,9 +288,11 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * 5. Use the Firebarrel. 
 
+
+***
   
 
-**Support Tickets  **
+**Support Tickets**
 
 * Tickets regarding compensation for items/vehicles must include video proof. For example, if your vehicle glitches/lags and breaks, we need to see the proof of it doing so.  
 
@@ -271,9 +300,11 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * Excessive amounts of tickets is not allowed and can be a punishable offense  
 
+
+***
   
 
-**Vehicles ** 
+**Vehicles** 
 
 * Vehicles will be 100% “drive at your own risk” if the population is higher than 55. Under extreme circumstances will we comp a car during this period. Video will be required of a few moments before and after the incident. This is to ensure it was truly a glitch out of your control.   
 
@@ -283,10 +314,13 @@ All KOS zones are marked with a purple circle and you will know if you are in a 
 
 * If you are driving at excessive speeds, and crash or desync because of this, we will not be comping your vehicle.   
 
+
+***
   
 
-**Insurance Policies  **
+**Insurance Policies**
 ** * admins will replace your vehicle no questions asked if you crash or glitch and it ruins your vehicle. (with video proof) **  
 
+***
 
-![](https://ibb.co/7WFxLjn)
+[![Logo.png](https://i.postimg.cc/vZmQc7XJ/Logo.png)](https://postimg.cc/LnrdW1cD)
