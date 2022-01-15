@@ -128,13 +128,13 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 * 18. You may perform a vehicle pit-maneuver only if you are in an active pursuit. Meaning you attempted to stop someone in a vehicle and they fled and you are chasing after them.  
 
   
-**Value Your Life  **
+**Value Your Life**
 
-**You must value your life at all times as if you only have that one life to live. Yes, it is a game and you can just respawn and keep playing, but you need to value your life on this server.   **
+**You must value your life at all times as if you only have that one life to live. Yes, it is a game and you can just respawn and keep playing, but you need to value your life on this server.**
 
 * 1. If you are clearly outnumbered in an interaction, such as getting held up by 5 bandits and you try to kill them all. That is unrealistic and is not valuing your life whatsoever.  
 
-*** 2. Not valuing your life can result in someone killing you. (i.e. if you say “shoot me”, you can be killed)**
+**2. Not valuing your life can result in someone killing you. (i.e. if you say “shoot me”, you can be killed)**
 
 
 ***
@@ -174,7 +174,7 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 
 * However, you are allowed to use third party voice software such as Discord to talk to team members if you have a working radio on your character. If you are caught without one, you may be banned.  
 
-**(you should only use the Server Discord if you are Playing on the Server) **
+**(you should only use the Server Discord if you are Playing on the Server)**
 
 
 ***
@@ -187,9 +187,9 @@ _TheRoadRP is primarily A roleplay server with PVE/PVP mixed in. At all times, w
 * Third Offense: 7-14 day ban  
 * Fourth Offense: Permanent ban  
 
-**Obviously, if you do something that requires a permanent ban, we will not be giving you a warning (i.e. hacking).  **
+**Obviously, if you do something that requires a permanent ban, we will not be giving you a warning (i.e. hacking).**
 
-**If at any time you feel you have been wrongfully banned, please open a support ticket and staff will review your ban.  **
+**If at any time you feel you have been wrongfully banned, please open a support ticket and staff will review your ban.**
 
 
 ***
